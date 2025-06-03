@@ -1,0 +1,9 @@
+import cv2 # import OpenCV
+from matplotlib import pyplot as plt #import matplotlib
+import numpy as np # import numpy
+
+img = cv2.imread('/content/original_man.jpg')   #Load the image file into memory
+plt.imshow(img)
+plt.title('man')
+plt.axis('on')
+plt.show()
